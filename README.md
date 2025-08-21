@@ -24,6 +24,9 @@ I siti dal quale ho fatto scraping (estrazione automatica dei dati tramite codic
 Melluso: https://www.melluso.com/it/
 NeroGiardini: https://nerogiardini.it/it/
 
+**VISUALIZZARE I DATI**
+Dopo lo scraping dei siti ho esportato i dati in un formato più leggibile. Se vuoi visionare i dati raccolti scarica il file "DataFrame.xls"
+
 **COME VEDERE IL CODICE**
 Per scrivere il codice ho utilizzato jupyter notebook attrvaerso Anaconda.
 Se vuoi vedere il codice scritto scarica il file "BuildWeek_codice_Python" e aprire con jupyter notebook o qualsiasi interprete del linguaggio Python in notebook
